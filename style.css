@@ -1,0 +1,155 @@
+input[type=text] {
+    padding: 10px 16px;
+    margin: 6px 0;
+    box-sizing: border-box;
+    border: 1px solid #555;
+    outline: none;
+  }
+  
+  textarea:focus {
+    background-color: lightblue;
+  }
+  
+  input[type=text]:focus {
+    background-color: lightblue;
+  }
+  
+  .erreur {
+    color: red;
+  }
+  
+  /* --- Base desktop (inchangée) --- */
+  fieldset {
+    background: #ffffdd;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  legend {
+    background: #ffff88;
+    padding: 6px 12px;
+    border-radius: 4px;
+  }
+  
+  table {
+    width: 100%;
+  }
+  
+  td {
+    vertical-align: top;
+  }
+  
+  /*  Rendons le formulaire adapatble à tout type d'écran */
+  @media (max-width: 992px) {
+    body {
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+    }
+  
+    form {
+      width: 100%;
+      max-width: 700px;
+    }
+  
+    fieldset {
+      width: 100%;
+      padding: 12px;
+    }
+  
+    table {
+      width: 100%;
+      border: none;
+      border-collapse: collapse;
+    }
+  
+    td {
+      display: block;
+      width: 100%;
+      margin-bottom: 8px; /*  Espace réduit */
+      text-align: center;
+    }
+  
+    legend {
+      text-align: center;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+  
+    input[type="text"],
+    textarea,
+    select {
+      width: 90%;
+      font-size: 16px;
+      margin: 4px auto;
+      display: block;
+    }
+  
+    input[type="button"],
+    input[type="reset"],
+    button {
+      width: 90%;
+      font-size: 15px;
+      padding: 8px;
+      margin: 6px auto; 
+      border-radius: 6px;
+      display: block;
+    }
+  
+    th {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin: 3px;
+      transform: scale(1.05);
+    }
+  
+    
+    .erreur {
+      display: block;
+      margin-top: 4px;
+      font-size: 14px;
+      text-align: center;
+    }
+  }
+  
+  /* --- Écrans petits (téléphones) --- */
+  @media (max-width: 600px) {
+    legend {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+  
+    form {
+      max-width: 95%;
+    }
+  
+    input[type="text"],
+    textarea,
+    select {
+      font-size: 14px;
+    }
+  
+    input[type="button"],
+    input[type="reset"],
+    button {
+      font-size: 14px;
+      padding: 6px;
+    }
+  
+    th {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+  
+    fieldset {
+      padding: 8px; 
+    }
+  }
+  

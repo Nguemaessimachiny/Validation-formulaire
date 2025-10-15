@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    </style>
+  </head>
+  <body>
+    <form name="F">
+      <fieldset style="background: #ffffdd">
+        <legend id="titre" style="background: #ffff88"><b>Client</b></legend>
+
+        <center>
+          <table border="0" cellspacing="0" cellpadding="5" width="100%">
+            <tr>
+              <td width="17%"><b>Civilité</b></td>
+              <td width="45%">
+                <input
+                  type="RADIO"
+                  name="civilite"
+                  value="Mademoiselle"
+                />Mademoiselle
+                <input
+                  type="RADIO"
+                  name="civilite"
+                  value="Madame"
+                  checked
+                />Madame
+                <input type="RADIO" name="civilite" value="Monsieur" />Monsieur
+              </td>
+
+              <td id="T1" width="38%">
+                <input type="text" name="display" size="15" value="" />
+              </td>
+            </tr>
+
+            <tr>
+              <td><b class="C1">Nom / Prénom</b></td>
+              <td>
+                <input
+                  id="C1"
+                  type="TEXT"
+                  name="nom"
+                  size="50"
+                  maxlength="80"
+                  onChange="verifierNom()"
+                />
+              </td>
+              <td id="T2"></td>
+            </tr>
+
+            <tr>
+              <td><b class="C2">Adresse</b></td>
+              <td>
+                <textarea
+                  id="C2"
+                  name="adresse"
+                  cols="50"
+                  rows="2"
+                  wrap="PHYSICAL"
+                  onChange="verifierAdresse()"
+                ></textarea>
+              </td>
+              <td id="T3"></td>
+            </tr>
+
+            <tr>
+              <td><b class="C3">No postal / Localité</b></td>
+              <td>
+                <input
+                  id="C3"
+                  type="TEXT"
+                  name="no_postal"
+                  size="5"
+                  maxlength="4"
+                  onChange="verifierpostal()"
+                />
+                <input
+                  id="C4"
+                  type="TEXT"
+                  name="localite"
+                  size="20"
+                  maxlength="80"
+                  value=""
+                />
+              </td>
+
+              <td id="T4"></td>
+            </tr>
+
+            <tr>
+              <td><b>Pays</b></td>
+              <td>
+                <select id="lepays" name="pays">
+                  <option>Tunisie</option>
+                  <option>Algérie</option>
+                  <option selected>Maroc</option>
+                </select>
+
+                <b> Ajouter pays</b>
+                <input
+                  id="C5"
+                  type="TEXT"
+                  name="monpays"
+                  size="20"
+                  maxlength="80"
+                  value="Libye"
+                />
+                <button type="button" onClick="ajouterPays()">
+                  Ajouter pays
+                </button>
+              </td>
+
+              <td id="T5"></td>
+            </tr>
+
+            <tr>
+              <td><b>Plateforme(s)</b></td>
+              <td>
+                <input
+                  type="CHECKBOX"
+                  name="materiel"
+                  value="Windows"
+                  checked
+                />Windows
+                <input
+                  type="CHECKBOX"
+                  name="materiel"
+                  value="Mac"
+                  checked
+                />Macintosh
+                <input type="CHECKBOX" name="materiel" value="Unix" />Unix
+              </td>
+
+              <td></td>
+            </tr>
+
+            <tr>
+              <td><b>Applications(s)</b></td>
+              <td>
+                <select name="applications" size="5" multiple>
+                  <option selected>Bureautique</option>
+                  <option>DAO</option>
+                  <option>Statistiques</option>
+                  <option>SGBD</option>
+                  <option selected>Internet</option>
+                </select>
+              </td>
+
+              <td></td>
+            </tr>
+          </table>
+        </center>
+      </fieldset>
+
+      <center>
+        <table border="0" cellspacing="0" cellpadding="10" width="95%">
+          <tr>
+            <th>
+              <input
+                type="button"
+                value="  Soumettre formulaire  "
+                onclick="AfficherAlert()"
+              />
+              <input
+                type="button"
+                value="  Enregistrer  "
+                onclick="Enregistrer()"
+              />
+              <input
+                type="button"
+                value="  Recuperer  "
+                onclick="Recuperer()"
+              />
+              <input
+                type="button"
+                value="  Vérification formulaire "
+                onclick="VerifierFormulaire()"
+              />
+              <input type="RESET" value=" Effacer " />
+            </th>
+          </tr>
+        </table>
+      </center>
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>
